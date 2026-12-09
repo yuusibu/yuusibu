@@ -20,4 +20,3 @@ lmk if I follow someone problematic
 or if you wanna be friends
 
 
-  ![Image alt](https://file.garden/asSIRhOOwG_05lgc/qual.webp)
